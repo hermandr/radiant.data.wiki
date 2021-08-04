@@ -85,7 +85,13 @@ radiant.data
 
 ### manage_ui.R
 
+[Azure ML load dataset](https://github.com/hermandr/radiant.data/blob/b2df4ee158d1288d4fce0a712646ec9390936488/inst/app/tools/data/manage_ui.R#L168)
+
 ### manage.R
 
-## Load data from Azure ML dataset repository
+[login_get_ws()](https://github.com/hermandr/radiant.data/blob/b2df4ee158d1288d4fce0a712646ec9390936488/inst/app/tools/data/manage.R#L212)
+
+[get_dataset_catalog()](https://github.com/hermandr/radiant.data/blob/b2df4ee158d1288d4fce0a712646ec9390936488/inst/app/tools/data/manage.R#L224)
+
+
 
