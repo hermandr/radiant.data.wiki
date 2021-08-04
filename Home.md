@@ -41,7 +41,9 @@ radiant.data
 1. global.R
 
     [Import libraries](https://github.com/hermandr/radiant.data/blob/8f2474a33db41a3c0aadecc57b7786a3b8705b67/inst/app/global.R#L176).  Add packages to import here.
+
     [Navigation UI for this module](https://github.com/hermandr/radiant.data/blob/8f2474a33db41a3c0aadecc57b7786a3b8705b67/inst/app/global.R#L495)
+
     [Shared UI across all modules](https://github.com/hermandr/radiant.data/blob/8f2474a33db41a3c0aadecc57b7786a3b8705b67/inst/app/global.R#L508)
 
 1. ui.R
