@@ -10,17 +10,17 @@ radiant.data
 ├───data
 ├───docs
 │   ├───articles
-│   │   └───pkgdown ...
+│   │   └───pkgdown - many files
 │   ├───news
 │   └───reference
 ├───inst
-│   └───app
+│   └───app - shiny app ui.R and server.R
 │       ├───rsconnect
 │       │   └───shinyapps.io
 │       │       └───vnijs
 │       ├───tools
 │       │   ├───app
-│       │   ├───data
+│       │   ├───data - ui and server files for each of the menus
 │       │   └───help
 │       │       └───figures
 │       └───www
@@ -36,6 +36,8 @@ radiant.data
     └───pkgdown
         └───images
 ```
+
+
 ### Manage data
 
 #### manage_ui.R
