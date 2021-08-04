@@ -77,10 +77,15 @@ radiant.data
 * transform_ui.R
 * combine_ui.R
 
-### Manage data
+## Modify to load dataset from Azure ML dataset repository
+![azureml dropbox](https://github.com/hermandr/radiant.data/blob/9378b3edd41a65f3fefc10a914edf7be5e8b3aa6/docs/reference/azureml_dropbox.png)
+1. Login to azureml
+2. Get catalog of datasets available and show in dropbox
+3. Load dataset selected in dropdown
 
-#### manage_ui.R
-#### manage.R
+### manage_ui.R
+
+### manage.R
 
 ## Load data from Azure ML dataset repository
 
