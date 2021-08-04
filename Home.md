@@ -94,7 +94,9 @@ radiant.data
 4. User selects multiple datasets to load
 4. User clicks on load button
 
-[Azure ML load dataset](https://github.com/hermandr/radiant.data/blob/b2df4ee158d1288d4fce0a712646ec9390936488/inst/app/tools/data/manage_ui.R#L168)
+![dropbox2](https://github.com/hermandr/radiant.data/blob/99d91b298b4a35a66c540dc7e2ba68d77582f5f9/docs/reference/azureml_dropbox2.png)
+
+Code for [Azure ML load dataset](https://github.com/hermandr/radiant.data/blob/b2df4ee158d1288d4fce0a712646ec9390936488/inst/app/tools/data/manage_ui.R#L168)
 
 
 ### manage.R
