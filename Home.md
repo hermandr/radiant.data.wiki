@@ -85,7 +85,17 @@ radiant.data
 
 ### manage_ui.R
 
+1. User selects Azure ML dataset in Load data type drop box
+2. login is performed 
+3. Catalog of datasets is displayed in the next drop box
+
+![dropbox1](https://github.com/hermandr/radiant.data/blob/21ba0283f941b9f8a149ffb4965c09018986ef13/docs/reference/azureml_dropbox1.png)
+
+4. User selects multiple datasets to load
+4. User clicks on load button
+
 [Azure ML load dataset](https://github.com/hermandr/radiant.data/blob/b2df4ee158d1288d4fce0a712646ec9390936488/inst/app/tools/data/manage_ui.R#L168)
+
 
 ### manage.R
 
