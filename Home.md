@@ -1,6 +1,6 @@
 # Customizing radiant.data
 
-[[https://github.com/hermandr/radiant.data/blob/main/img/octocat.png|alt=octocat]]
+[[https://github.com/hermandr/radiant.data/docs/reference/radiant.data.manage.png|alt=radiant.data.manage]]
 
 ## Folder Structure of radiant.data
 
