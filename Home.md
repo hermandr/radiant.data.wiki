@@ -42,14 +42,40 @@ radiant.data
 
     [Import libraries](https://github.com/hermandr/radiant.data/blob/8f2474a33db41a3c0aadecc57b7786a3b8705b67/inst/app/global.R#L176).  Add packages to import here.
 
-    [Navigation UI for this module](https://github.com/hermandr/radiant.data/blob/8f2474a33db41a3c0aadecc57b7786a3b8705b67/inst/app/global.R#L495)
+    Definition of [Navigation UI for this module](https://github.com/hermandr/radiant.data/blob/8f2474a33db41a3c0aadecc57b7786a3b8705b67/inst/app/global.R#L495)
 
-    [Shared UI across all modules](https://github.com/hermandr/radiant.data/blob/8f2474a33db41a3c0aadecc57b7786a3b8705b67/inst/app/global.R#L508)
+    Definition of [Shared UI across all modules](https://github.com/hermandr/radiant.data/blob/8f2474a33db41a3c0aadecc57b7786a3b8705b67/inst/app/global.R#L508)
 
 1. ui.R
+    
+    Navigation UI
+
+    Shared UI 
+
+    Help menu
+    
 1. server.R
 
+    [Source files](https://github.com/hermandr/radiant.data/blob/8f2474a33db41a3c0aadecc57b7786a3b8705b67/inst/app/server.R#L5) 
+
+    init.R - functions to set initial values and take information from r_state
+
+    radiant.R - function to save app state on refresh or crash
+
+    tools/app/*R - shared radiant functions
+
+    tools/data/*R - functions for this module
+
 ### folder inst/app/tools/data
+* data.ui.R - Shiny interface for data tabs
+* manage_ui.R
+** manage.R - functions related to manage_ui
+* view_ui.R
+* visualize_ui.R
+* pivotr_ui.R
+* explore_ui.R
+* transform_ui.R
+* combine_ui.R
 
 ### Manage data
 
