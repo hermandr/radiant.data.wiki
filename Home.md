@@ -69,7 +69,7 @@ radiant.data
 ### folder inst/app/tools/data
 * data.ui.R - Shiny interface for data tabs
 * manage_ui.R
-** manage.R - functions related to manage_ui
+    * manage.R - functions related to manage_ui
 * view_ui.R
 * visualize_ui.R
 * pivotr_ui.R
