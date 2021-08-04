@@ -42,8 +42,9 @@ radiant.data
 1. server.R
 
 ### folder inst/app
-1. global.R
-1.* [code import libraries](https://github.com/hermandr/radiant.data/blob/8f2474a33db41a3c0aadecc57b7786a3b8705b67/inst/app/global.R#L176)
+
+# global.R
+#* [code import libraries](https://github.com/hermandr/radiant.data/blob/8f2474a33db41a3c0aadecc57b7786a3b8705b67/inst/app/global.R#L176)
 
 ### folder inst/app/tools/data
 
