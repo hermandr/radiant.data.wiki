@@ -36,7 +36,14 @@ radiant.data
     └───pkgdown
         └───images
 ```
+### Startup sequence
+1. global.R
+1. ui.R
+1. server.R
 
+### folder inst/app
+
+### folder inst/app/tools/data
 
 ### Manage data
 
